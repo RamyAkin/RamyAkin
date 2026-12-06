@@ -62,8 +62,8 @@ I'm a software engineer with a First-Class BSc from the University of Lancashire
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=RamyAkin&theme=tokyonight&hide_border=true" />
-    <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=RamyAkin&theme=default&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=RamyAkin&theme=tokyonight&hide_border=true&v=20261206" />
+    <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=RamyAkin&theme=default&hide_border=true&v=20261206" />
   </picture>
 </p>
 
