@@ -8,6 +8,18 @@
 
 </div>
 
+## Flutter and Dart
+
+I build Flutter apps and contribute to the Flutter and Dart tooling itself.
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [**Flutter**](https://github.com/flutter/flutter) | [Detect missing libstdc++ in `flutter doctor` on Linux](https://github.com/flutter/flutter/pull/195705) | Merged |
+| [**Flutter**](https://github.com/flutter/flutter) | [Create xcfilelists during macOS project setup](https://github.com/flutter/flutter/pull/195692) | In review |
+| [**Dart core**](https://github.com/dart-lang/core) | [Lower-case names for two mixed-case lints in `lints`](https://github.com/dart-lang/core/pull/1040) | Merged |
+| [**Dart i18n**](https://github.com/dart-lang/i18n) | [Reject misplaced percent and permill symbols in `intl`'s NumberParser](https://github.com/dart-lang/i18n/pull/1126) | In review |
+| [**drift**](https://github.com/simolus3/drift) | [Postgres migration tooling in the docs](https://github.com/simolus3/drift/pull/3900), merged by the maintainer with changes | Merged |
+
 ## About
 
 I'm a software engineer with a First-Class BSc from the University of Lancashire (2026), working across AI, data and mobile. I like projects that carry a feature from the first prototype all the way to something people can install and use.
@@ -23,27 +35,26 @@ I'm a software engineer with a First-Class BSc from the University of Lancashire
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,dart,flutter,ts,js,react,nodejs,nestjs,java,cpp,cs,unity,postgres,mysql,mongodb,prisma,supabase,rabbitmq,docker,azure,githubactions,linux&perline=8" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=dart,flutter,py,pytorch,opencv,ts,js,react,nodejs,nestjs,java,cpp,cs,unity,postgres,mysql,mongodb,prisma,supabase,rabbitmq,docker,azure,githubactions,linux&perline=8" alt="Tech stack icons" />
 </p>
 
 ## Featured projects
 
 | Project | What it is |
 | --- | --- |
-| [**narwhals**](https://github.com/narwhals-dev/narwhals) | A lightweight compatibility layer that lets one dataframe API run on pandas, Polars, PyArrow and other backends. I added `Series.from_arrow`, which is merged. |
 | [**ClimaFitAI**](https://github.com/RamyAkin/ClimaFitAI-public) | A cross-platform Flutter app that recommends outfits from live weather and personal style. [Live site](https://climafitai.web.app/). |
+| [**narwhals**](https://github.com/narwhals-dev/narwhals) | A lightweight compatibility layer that lets one dataframe API run on pandas, Polars, PyArrow and other backends. I added `Series.from_arrow`, which is merged. |
 | [**FlashBoard**](https://github.com/RamyAkin/FlashBoard) | Turns lecture PDFs into spaced-repetition flashcards and quizzes. Built in 48 hours at a university hackathon. First for complexity, second overall. |
 | [**WIMS**](https://github.com/RamyAkin/WIMS) | An IoT water-quality sensor pipeline, from ESP32 firmware through PostgreSQL to a Node.js and React dashboard. |
 | [**DETECT**](https://github.com/RamyAkin/DETECT) | A research project on deepfake and liveness detection, combining sensor challenges with a vision ensemble. |
 
-## Open source
+## Other open source
 
 | Project | Contributions |
 | --- | --- |
-| [**narwhals**](https://github.com/narwhals-dev/narwhals) | [`Series.from_arrow` and `Series.__arrow_c_array__`](https://github.com/narwhals-dev/narwhals/pull/4122) (merged). [Docs for the `time_unit_compat` test helper](https://github.com/narwhals-dev/narwhals/pull/4158) (in review). |
-| [**drift**](https://github.com/simolus3/drift) | [Postgres migration tooling in the docs](https://github.com/simolus3/drift/pull/3900), co-authored with the maintainer (landed). |
+| [**narwhals**](https://github.com/narwhals-dev/narwhals) | [`Series.from_arrow` and `Series.__arrow_c_array__`](https://github.com/narwhals-dev/narwhals/pull/4122) and [docs for the `time_unit_compat` test helper](https://github.com/narwhals-dev/narwhals/pull/4158), both merged. |
 | [**xarray**](https://github.com/pydata/xarray) | [User-guide fix for how MultiIndex levels print](https://github.com/pydata/xarray/pull/11888) (merged). |
-| [**Flutter**](https://github.com/flutter/flutter) | [macOS xcfilelists at project setup](https://github.com/flutter/flutter/pull/195692) and [a `flutter doctor` check for libstdc++ on Linux](https://github.com/flutter/flutter/pull/195705) (in review). |
+| [**oxc**](https://github.com/oxc-project/oxc) | [Report re-exported imports once in the `no-restricted-imports` lint](https://github.com/oxc-project/oxc/pull/28920) (merged). |
 
 ## Stats
 
